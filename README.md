@@ -1,0 +1,11 @@
+# dsh-oil-change · 换油周期
+
+## 工具
+
+- `oil_change`：换油周期：按参数精确计算，返回明确建议。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-oil-change
+```
